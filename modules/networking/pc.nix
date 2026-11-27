@@ -9,6 +9,7 @@
         };
       };
       networkmanager.wifi.backend = "iwd";
+      dhcpcd.wait = "background";
     };
 
     services.dbus.packages = [
