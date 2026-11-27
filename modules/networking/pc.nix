@@ -1,5 +1,5 @@
 {
-  nixos.modules.base = {pkgs, ...}: {
+  nixos.modules.pc = {pkgs, ...}: {
     networking = {
       wireless.iwd = {
         enable = true;
