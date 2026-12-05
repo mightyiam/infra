@@ -25,6 +25,7 @@
     stylix = lib.mkMerge [
       {
         enable = true;
+        enableReleaseChecks = false;
         homeManagerIntegration.autoImport = false;
       }
 
@@ -47,6 +48,9 @@
 
   homeManager.modules.base = {
     imports = [stylix.homeModules.stylix];
-    stylix.enable = true;
+    stylix = {
+      enable = true;
+      enableReleaseChecks = false;
+    };
   };
 }
