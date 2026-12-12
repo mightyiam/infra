@@ -31,7 +31,7 @@
           options.desc = "create";
         }
         {
-          key = "d";
+          key = "D";
           action = "duplicateFile";
           options.desc = "duplicate";
         }
