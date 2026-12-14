@@ -1,14 +1,17 @@
 {
   armilaria = {
-    plugins.rustaceanvim = {
-      enable = true;
-      settings.server.default_settings.rust-analyzer = {
-        check = {
-          allTargets = true;
-          command = "clippy";
+    plugins = {
+      rustaceanvim = {
+        enable = true;
+        settings.server.default_settings.rust-analyzer = {
+          check = {
+            allTargets = true;
+            command = "clippy";
+          };
+          inlayHints.lifetimeElisionHints.enable = "always";
         };
-        inlayHints.lifetimeElisionHints.enable = "always";
       };
+      crates.enable = true;
     };
     lsp.keymaps = [
       {
