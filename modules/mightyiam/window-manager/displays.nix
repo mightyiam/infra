@@ -1,20 +1,15 @@
 {lib, ...}: {
   home.gui = hmArgs @ {pkgs, ...}: let
-    # https://wiki.hypr.land/Configuring/Monitors, example:
+    # https://wiki.hypr.land/configuring/core/monitors/, example:
     #
-    # ``` hyprlang
-    # monitorv2 {
-    #   output = DP-1
-    #   mode = 1920x1080@60
-    #   position = auto-right
-    #   scale = 1
-    # }
-    # monitorv2 {
-    #   output = HDMI-A-1
-    #   mode = 1920x1080@75
-    #   position = auto-left
-    #   scale = 1
-    # }
+    # ``` lua
+    # hl.monitor({
+    #   output = "DP-1",
+    #   mode = "3840x2160@120",
+    #   scale = 1.0,
+    #   position = "auto-right",
+    #   vrr = true,
+    # })
     # ```
     baseName = "monitors";
     hyprlandConfPath = "${hmArgs.config.xdg.configHome}/hypr/${baseName}.lua";
