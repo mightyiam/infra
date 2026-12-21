@@ -16,6 +16,9 @@
       # https://github.com/nix-community/stylix/discussions/2232
       stylix.targets = {
         gtksourceview.enable = false;
+
+        # https://github.com/nix-community/stylix/issues/2582
+        river.enable = false;
       };
 
       # 2026-05-27: found that cursor was not present in entire screen sharing.
