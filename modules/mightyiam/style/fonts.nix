@@ -7,7 +7,7 @@
       serif = cfg.monospace;
 
       monospace = {
-        package = pkgs.nerd-fonts.open-dyslexic;
+        package = pkgs.nerd-fonts.opendyslexic;
         name = "OpenDyslexicM Nerd Font Mono";
       };
 
