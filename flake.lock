@@ -19,11 +19,11 @@
     "files": {
       "flake": false,
       "locked": {
-        "lastModified": 1798604104,
-        "narHash": "sha256-GomiCuVPUPdcf26jWFBdkzp4wqpf6mjWlCQfZj6XVD8=",
+        "lastModified": 1798672667,
+        "narHash": "sha256-VxzNnBPSxMQoSIBLFXznMCfbrUFYY8Um5fUrdfLDN4o=",
         "owner": "mightyiam",
         "repo": "files",
-        "rev": "57e98191bd30a856f38aced11b16ac0abe792635",
+        "rev": "51d7255ca0276e8210324ee991e3b60121ff8a42",
         "type": "github"
       },
       "original": {
@@ -84,11 +84,11 @@
     "home-manager": {
       "flake": false,
       "locked": {
-        "lastModified": 1798619891,
-        "narHash": "sha256-IizZdE5OPn1KCzyF2jpaGKqyQOIrEnoJJxgxK4JD1X0=",
+        "lastModified": 1798625128,
+        "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "aaa657384d20b27b73f9303f87eebc898d41034c",
+        "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
         "type": "github"
       },
       "original": {
@@ -148,11 +148,11 @@
     "nixpkgs": {
       "flake": false,
       "locked": {
-        "lastModified": 1798555731,
-        "narHash": "sha256-TCCrZ8vZRnbCveyCF71evAC2beA7xWrMerIglfLyb3I=",
-        "rev": "6c59ec34264d197018d9025e28ee7dbfca99c74b",
+        "lastModified": 1798613536,
+        "narHash": "sha256-wgwDaOoK6o5SgQVK8Iha6xCdSewllUOOmAVSelLAOT8=",
+        "rev": "c844c734907996d0ba3628f9b4815934b41e6248",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1154723.6c59ec34264d/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1155442.c844c7349079/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -193,11 +193,11 @@
     "pr-tracker": {
       "flake": false,
       "locked": {
-        "lastModified": 1798623748,
-        "narHash": "sha256-sLr6ne2afUK1ibiUKAkVw4zKaViZBtqxYxPS4loMfNw=",
+        "lastModified": 1798625761,
+        "narHash": "sha256-Ucxg1VRv+SxGrgDGXvZzqCAh52QHZfCBD+TViiDQAck=",
         "owner": "molybdenumsoftware",
         "repo": "pr-tracker",
-        "rev": "afe9dd261c21b779df8f293f83afc4f119702b6a",
+        "rev": "80a5e7a222661f8e44359505ac255f183b351312",
         "type": "github"
       },
       "original": {
@@ -265,11 +265,11 @@
     "stylix": {
       "flake": false,
       "locked": {
-        "lastModified": 1798587219,
-        "narHash": "sha256-VVkfd3nt1gDsrwwSpmYB7umNk43jfaN66/oRBvSww6g=",
+        "lastModified": 1798667930,
+        "narHash": "sha256-D1ImdEZeEo4JKvNAq8fOH1mJ2DId03C7IizuLaQ15HE=",
         "owner": "nix-community",
         "repo": "stylix",
-        "rev": "7b3ce14d2876f641a09701e5c76619fcec9c2550",
+        "rev": "49808b874996eaaa83cf252f04768272180b78d6",
         "type": "github"
       },
       "original": {
