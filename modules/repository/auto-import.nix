@@ -13,7 +13,7 @@
     This means files can be moved around and nested in directories freely.
 
     > [!NOTE]
-    > This pattern has been the inspiration of [an auto-imports library, import-tree](https://github.com/vic/import-tree).
+    > This pattern has been the inspiration of [an auto-imports library, import-tree](https://github.com/denful/import-tree).
 
   '';
 }
